@@ -302,7 +302,6 @@ export default function CanvasPage() {
   };
 
   const startDrawing = (e: React.MouseEvent | React.TouchEvent) => {
-    e.preventDefault();
     if (!brushEngineRef.current) return;
 
     // Handle pending welcome back greeting
@@ -336,7 +335,6 @@ export default function CanvasPage() {
   };
 
   const draw = (e: React.MouseEvent | React.TouchEvent) => {
-    e.preventDefault();
     if (!brushEngineRef.current || !brushEngineRef.current.isDrawing) return;
 
     const { x, y } = getCoordinates(e);
