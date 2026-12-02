@@ -4,8 +4,10 @@ import { Sparkles, Brain, MousePointer2, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Navbar } from '../components/Navbar';
 import { MentorCharacter } from '../components/MentorCharacter';
+import { useAuth } from '../context/AuthContext';
 
 const LandingPage = () => {
+  const { user } = useAuth();
   return (
     <div className="min-h-screen bg-[#FDFCF9] dark:bg-[#0a0a0a] text-zinc-800 dark:text-zinc-100 font-sans selection:bg-amber-100 selection:text-amber-900 transition-colors duration-500">
       <Navbar />
@@ -51,7 +53,7 @@ const LandingPage = () => {
               className="flex flex-wrap items-center justify-center lg:justify-start gap-4"
             >
               <Link 
-                to="/auth" 
+                to={user ? '/studio' : '/auth'} 
                 className="group flex items-center gap-2 px-10 py-5 bg-amber-600 text-white font-bold rounded-2xl hover:bg-amber-700 transition-all shadow-xl shadow-amber-600/20 active:scale-95"
               >
                 Start Creating
