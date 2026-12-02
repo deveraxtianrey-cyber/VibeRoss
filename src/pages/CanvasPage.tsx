@@ -463,7 +463,7 @@ export default function CanvasPage() {
                 temperature: 0.7,
                 maxOutputTokens: 1000,
                 thinkingConfig: {
-                  thinkingBudget: 0
+                  thinkingLevel: 'MINIMAL'
                 }
               }
             })
