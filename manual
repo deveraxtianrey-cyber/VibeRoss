@@ -1,0 +1,49 @@
+# VibeRoss Artist Studio — Owner's & User Manual
+
+Welcome to **VibeRoss**, the Zen-inspired digital art studio designed for the future of digital art education. Built to replace the daunting dread of the blank page with warm, mindful, and collaborative inspiration, VibeRoss pairs your creative spirit with an interactive, multimodal AI mentor. 
+
+---
+
+## 🎨 Core Philosophy: "No Mistakes, Just Happy Accidents"
+
+Most art sessions end before they begin due to "blank page syndrome." VibeRoss is crafted around the concept of gentle, pressure-free creation. The platform creates a supportive sandbox where children and artists can explore colors, refine spatial coordination, and build confidence through active, constructive dialogue with our virtual sensei.
+
+---
+
+## 🚀 Key Platform Features
+
+### 1. The Multimodal Canvas & Brush Engine
+*   **Physics-Based Strokes**: Paint with fluid, premium, realistic brush systems (like the classic 2-inch brush) designed to emulate physical paint dynamics.
+*   **Pigment Mixing Laboratory**: A dedicated physical color mixer allowing you to blend custom colors and store them inside your unique workspace palette.
+*   **Spatial Canvas Critique**: Built-in visual scaling and capture protocols that intelligently compress canvas data, allowing the AI to scan high-density stroke areas for accurate, token-efficient critique.
+
+### 2. Dual-Engine Vocal Feedback System
+The audio system operates on two parallel, token-conscious engines to provide smooth voice output that perfectly mirrors Bob's gentle, slow, and encouraging cadence directly in your browser:
+*   **Generative AI Critique (Every 1.5 Minutes)**: Every 1.5 minutes, VibeRoss scans your canvas, evaluates the texture and composition, and gives you a 2-3 sentence personalized review. It sends the canvas snapshot through the `/api/critique` backend proxy to the Google Gemini API and uses your browser's built-in Text-To-Speech engine (carefully slowed down and pitched to sound warm and deep).
+*   **Ambient Encouragements (Random Interval)**: To keep you company while you create without draining API tokens, VibeRoss chimes in randomly with classic static encouragements (e.g., *"There are no mistakes, just happy accidents"* or *"Happy little strokes, that's all it takes"*). These are processed with bracketed emotional cues (`[Warmly]`, `[Gently]`) and spoken by the same local voice.
+*   **Voice-Unlocked Welcomes**: When resuming saved masterpieces, VibeRoss shows a "Welcome Back" greeting immediately. To comply with browser autoplay restrictions, he speaks this personalized greeting the very second you make your first brush stroke, ensuring a smooth, bug-free audio entry.
+*   **Master Volume Controls**: Fully independent volume controls synced across the Canvas Sidebar and the main Studio Dashboard. Changing the slider in one place updates the master level in your browser's local storage instantly.
+
+### 3. Persistent Masterpiece Storage & Firebase Sync
+*   **Artwork Resumption**: Your complete canvas state, along with the full history of conversations (questions, critique, and positive affirmations), is saved to Cloud Firestore powered by Firebase.
+*   **Secure CRUD Actions**: Firestore Security Rules prevent unauthorized modification or deletion of canvases, ensuring each artist's studio workspace is entirely private and secure.
+*   **Personalized Galleries**: Instantly rename, preview, delete, or load historical projects in a clean, unified art portfolio.
+
+### 4. Interactive Mentor UI & Responsive Elements
+*   **Stateful Animations**: VibeRoss isn't a static image—he is an active presence in your studio. Watch him transition dynamically between `idle` states (alternating physical frames), `thinking` states, and an animated `talking` state when his voice plays.
+*   **Draggable On-Canvas Widget**: Reposition the mentor anywhere on your canvas so he never blocks your brush path.
+*   **Dynamic Mirroring**: Flipped CSS layout variables ensure VibeRoss naturally "faces" your artwork as you paint.
+*   **Responsive Scaling**: The mentor gracefully scales down to a compact size on mobile layouts and returns to full scale on desktop displays.
+
+---
+
+## 🎚️ How to Control VibeRoss Settings
+Inside your **Studio Settings** or **Canvas Workspace**, you can customize your experience in real time:
+1.  **VibeRoss Master Volume**: Drag the custom master volume slider to adjust speech levels (0% to 100%).
+2.  **Audio Feedback Switch**: Toggle real-time audio entirely if you prefer to paint in absolute silence.
+3.  **Studio Theme**: Swap between a clean, bright, paper-like warm cream theme (`#FDFCF9`) and a premium, dark velvet mode (`#0a0a0a`) for late-night creativity.
+
+---
+
+*“We want happy paintings. If you want sad things, watch the news.”*  
+**Welcome to your happy space. Happy painting! 🎨✨**
