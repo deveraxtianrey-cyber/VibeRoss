@@ -49,24 +49,24 @@ Built to feel like a real guided painting session, VibeRoss replaces flat digita
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="./screenshots/landing.png" alt="Landing Page" width="100%" />
+      <img src="/screenshots/landing.PNG" alt="Landing Page" width="100%" />
       <br />
-      <em>The Studio Entrance</em>
+      <em>The Studio Landing Page</em>
     </td>
     <td align="center" width="50%">
-      <img src="./screenshots/dashboard.png" alt="Studio Dashboard" width="100%" />
+      <img src="/screenshots/dashboard.PNG" alt="Studio Dashboard" width="100%" />
       <br />
       <em>Personal Gallery & Settings</em>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="./screenshots/mixing_board.png" alt="Pigment Mixing Palette" width="100%" />
+      <img src="/screenshots/mixing_board.PNG" alt="Pigment Mixing Palette" width="100%" />
       <br />
       <em>Physical Color Mixing Board</em>
     </td>
     <td align="center" width="50%">
-      <img src="./screenshots/main_board.png" alt="Live Painting & AI Mentor" width="100%" />
+      <img src="/screenshots/main_board.PNG" alt="Live Painting & AI Mentor" width="100%" />
       <br />
       <em>Live Canvas & Mentor Critique</em>
     </td>
