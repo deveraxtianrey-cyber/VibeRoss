@@ -1,85 +1,74 @@
-# VibeRoss 🎨🌲✨
+<div align="center">
 
-> **"There are no mistakes, just happy accidents."** — A gentle, multimodal AI painting mentor designed to guide and inspire artists through the joy of coloring.
+# 🎨 VIBEROSS 🎨
 
-VibeRoss is an interactive digital painting application that pairs a clean, physics-based canvas with a friendly, conversational AI mentor inspired by the gentle philosophy of Bob Ross. Using real-time visual analysis, spatial awareness, and audio feedback, VibeRoss turns every stroke into a peaceful learning moment.
+**A calming, AI-mentored digital painting studio with realistic color mixing and live voice feedback.**
 
----
+![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-## 🌟 Features
-
-### 🤖 Multimodal AI Mentor
-*   **Whole-Canvas Composition Analysis:** Powered by Gemini's multimodal vision model, VibeRoss analyzes the composition, balance, and color harmony of your entire canvas rather than just isolated strokes.
-*   **Signature Bob Ross Tone:** Gentle, poetic, and encouraging feedback written in a signature "Ross-ism" style (exactly 2-3 soothing sentences per check-in).
-*   **Animated Avatar:** An interactive VibeRoss character that animates its mouth and glows dynamically depending on whether he is thinking, talking, or resting.
-
-### ⏱️ Event-Driven Critique Engine
-*   **Talking-Paced Pacing:** Instead of rigid background intervals, the 90-second critique countdown starts **only after VibeRoss finishes speaking**, giving you pure, unhurried time to focus.
-*   **Ambient Encouragements:** Subtle, friendly check-ins occur randomly within the waiting window to keep the workspace feeling warm and supportive.
-*   **Self-Healing Recovery:** Smart fail-safes catch network errors or speech synthesis freezes, ensuring the critique timer always recovers.
-
-### 🔇 Mute & Silent Speaking Simulation
-*   **Accessibility Fallback:** If your browser or device lacks Text-to-Speech (TTS), or if the volume is muted (0%), VibeRoss simulates speaking by computing a custom duration based on reading speed (2.5 words/sec).
-*   **Tab-Mute Protection:** Decouples the avatar animation from the browser's audio execution thread. Even if you mute the browser tab, VibeRoss will animate and display his dialog seamlessly.
-*   **Crash-Proof Safety Timers:** Employs defensive browser backstops to prevent SpeechSynthesis queue locks from freezing the application loop.
-
-### 🖌️ Physics-Based Painting Sandbox
-*   **Brushes & Strokes:** Supports a broad 2-inch blending brush and a delicate script liner pen with custom interpolation.
-*   **Pigment Mixing Palette:** Open the Mixing Modal to combine primary pigment profiles to create custom colors. Built with full multi-touch support for iPad, tablets, and mobile screens.
-*   **Flicker-Free Studio Saving:** Save your drawings directly to the database. The app updates your address bar with the database ID (`/canvas/:id`) with zero screen flicker and keeps you on the canvas so you don't lose your flow.
-
-### 🌓 Premium Dynamic Interface
-*   **Modern Zen Aesthetics:** A gorgeous, glassmorphism-based UI featuring HSL tailored colors, dark mode support, and smooth micro-animations.
-*   **Fully Responsive:** Redesigned layout that scales from desktop setups down to mobile viewport widths, including a slide-out navigation sidebar drawer for small screens.
+</div>
 
 ---
 
-## 🚀 How to Use the App
+## 🖌️ The Canvas Awaits
 
-### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) (v18 or higher) installed on your computer.
+**VibeRoss** is a browser-based digital painting studio paired with an encouraging AI art mentor. Step up to a $1024 \times 768$ gesso canvas, swirl custom colors together on a virtual palette, and paint with responsive brushes while your mentor watches your progress and shares periodic spoken and visual feedback.
 
-### 1. Installation
-Clone the repository and install the dependencies:
-```bash
-npm install
-```
+Built to feel like a real guided painting session, VibeRoss replaces flat digital color blending with realistic pigment mixing and bristle physics—turning every blank canvas into a relaxing creative session.
 
-### 2. Environment Configuration
-Create a `.env` or `.env.local` file in the root directory and add your credentials (see `.env.example`):
-```env
-# Gemini API Configuration (Server-side only)
-GEMINI_API_KEY=your_gemini_api_key_here
+## 🛠️ The Studio Tools
 
-# Firebase Configuration (Auth + Firestore)
-VITE_FIREBASE_API_KEY=your_firebase_api_key
-VITE_FIREBASE_AUTH_DOMAIN=your-project.firebaseapp.com
-VITE_FIREBASE_PROJECT_ID=your-project-id
-VITE_FIREBASE_STORAGE_BUCKET=your-project.firebasestorage.app
-VITE_FIREBASE_MESSAGING_SENDER_ID=your_messaging_sender_id
-VITE_FIREBASE_APP_ID=your_firebase_app_id
-```
+* **Frontend & Routing:** React 19, TypeScript, React Router v7, Tailwind CSS v4, and Motion for a responsive studio workspace and animated mentor character.
+* **Realistic Paint & Brush Engine:** Custom HTML5 engine simulating physical paint mixing (Kubelka-Munk color theory) and flexible brush bristles.
+* **AI Mentor & Voice:** Google Gemini paired with the browser Web Speech API to review live canvas snapshots and speak encouraging critiques.
+* **API Proxy & Security:** Vercel Serverless Function and local Express server keeping `GEMINI_API_KEY` strictly on the backend.
+* **Auth & Cloud Gallery:** Firebase Authentication (Email/Password & Google OAuth), Cloud Firestore, and security rules for saving and managing artworks.
+* **Build Tooling:** Vite 6 for fast bundling and local proxy routing.
 
-### 3. Running Locally
-Start the local API proxy and development server in separate terminals:
-```bash
-# Terminal 1: Start the Gemini API proxy server
-npm run server
+## ✨ Studio Features
 
-# Terminal 2: Start the Vite dev server
-npm run dev
-```
-Open [http://localhost:3000](http://localhost:3000) in your browser to start painting!
+* **Physical Color Mixing Palette:** Swirl pigments together on an interactive mixing board—blending yellow and blue naturally into vibrant green instead of muddy gray—and sample exact colors straight onto your brush.
+* **Two Expressive Brushes:** Switch between a wide, stiff **2-Inch Blending Brush** for sweeping backgrounds and a flexible **Script Liner** for fine details, with dynamic paint load across mouse and touch screens.
+* **Live AI Art Mentor:** After your first brushstroke, your mentor periodically checks active canvas progress every 90 seconds, displaying clean speech bubbles and speaking critiques aloud (with mute/volume controls and automatic fallback timers).
+* **Personal Art Gallery:** Sign in to save paintings to the cloud with automatic WebP/JPEG compression, resume unfinished canvases anytime, rename or delete works, and toggle between Light and Dark studio themes.
 
-### 4. Build and Deploy (Vercel)
-Push your repository to GitHub and import it in [Vercel](https://vercel.com), configuring `GEMINI_API_KEY` and all `VITE_FIREBASE_*` environment variables in Vercel's Project Settings. Vercel automatically serves the Vite frontend and routes `/api/critique` to `api/critique.ts`.
+## 📖 How to Paint
 
----
+1. **Enter the Studio:** Sign up with Email/Password or Google OAuth to unlock your personal gallery.
+2. **Start a Canvas:** Open a fresh $1024 \times 768$ gesso canvas or resume a saved painting from your Studio Dashboard.
+3. **Mix Your Palette:** Open the mixing board to blend custom colors or pick from preset pigments.
+4. **Make Happy Little Strokes:** Choose your brush size and style, paint on the canvas, and listen as your AI mentor reacts to your artwork in real time.
+5. **Save Your Masterpiece:** Click save to store your painting in your cloud gallery.
 
-## 🎨 Creative Guide
-1.  **Register/Login:** Head to the studio to access your personal gallery.
-2.  **Start a Canvas:** Select a brush type and choose your starting color profile.
-3.  **Paint:** VibeRoss will welcome you warmly on your first stroke.
-4.  **Recieve Feedback:** Keep painting. Every 10+ strokes and 90 seconds, VibeRoss will look at the whole canvas and offer gentle, poetic advice.
-5.  **Mix Pigments:** Tap **"Mix"** in the sidebar palette to combine colors on the live touch-supported mixing board.
-6.  **Save:** Hit **"Save Masterpiece"** at any point to save your image and history without leaving your canvas.
+## 📸 Studio Snapshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./screenshots/landing.png" alt="Landing Page" width="100%" />
+      <br />
+      <em>The Studio Entrance</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="./screenshots/dashboard.png" alt="Studio Dashboard" width="100%" />
+      <br />
+      <em>Personal Gallery & Settings</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./screenshots/mixing_board.png" alt="Pigment Mixing Palette" width="100%" />
+      <br />
+      <em>Physical Color Mixing Board</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="./screenshots/main_board.png" alt="Live Painting & AI Mentor" width="100%" />
+      <br />
+      <em>Live Canvas & Mentor Critique</em>
+    </td>
+  </tr>
+</table>
