@@ -14,6 +14,10 @@
 
 ---
 
+## Links
+
+* **Website:** https://vibeross.vercel.app/
+
 ## 🖌️ The Canvas Awaits
 
 **VibeRoss** is a browser-based digital painting studio paired with an encouraging AI art mentor. Step up to a $1024 \times 768$ gesso canvas, swirl custom colors together on a virtual palette, and paint with responsive brushes while your mentor watches your progress and shares periodic spoken and visual feedback.
